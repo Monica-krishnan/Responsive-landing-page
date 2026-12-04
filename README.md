@@ -1,4 +1,8 @@
+<<<<<<< HEAD
 
+=======
+# 
+>>>>>>> b35d55051302325c324f243b7a2e477505cd44c6
 # NEXORA — Responsive Landing Page
 
 A clean, professional, and fully responsive landing page for **NEXORA** (Tamil Nadu, India), built with **HTML**, **CSS**, and **Vanilla JavaScript** — no frameworks required.
@@ -85,6 +89,7 @@ responsive-landing-page/
 1. Drop your hero image at `images/hero-image.png` (optional).
 2. Open `index.html` in any modern browser — no build step needed!
 
+<<<<<<< HEAD
 # NEXORA — Responsive Landing Page
 
 ## Internship Details
@@ -93,3 +98,4 @@ responsive-landing-page/
 - Intern ID: CIS425
 - Project: Responsive Landing Page
 - Technologies: HTML, CSS, JavaScript
+
