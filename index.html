@@ -1,256 +1,511 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8"/>
-<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-<title>My Portfolio</title>
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet"/>
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
-<link rel="stylesheet" href="style.css"/>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Nexora – Digital solutions from Tamil Nadu, India. Modern web, mobile, and design services." />
+  <title>NEXORA | Digital Solutions</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
 </head>
 <body>
 
-<canvas id="stars-bg"></canvas>
-<div id="confetti-wrap"></div>
-<div id="toast"><i class="fas fa-heart" style="color:#fbbf24;margin-right:0.4rem;"></i> Thanks for visiting my portfolio! 🎉</div>
-
-<!-- ============================================================
-     NAV
-============================================================ -->
-<nav>
-  <div class="nav-logo" id="logo-btn">Portfolio</div>
-  <ul class="nav-menu">
-    <li><button id="nb-home"     class="active">Home</button></li>
-    <li><button id="nb-about"           >About</button></li>
-    <li><button id="nb-skills"          >Skills</button></li>
-    <li><button id="nb-projects"        >Projects</button></li>
-    <li><button id="nb-contact"         >Contact</button></li>
-  </ul>
-  <div class="hamburger" id="hamburger"><span></span><span></span><span></span></div>
-</nav>
-
-<div class="mobile-menu" id="mobile-menu">
-  <button id="mb-home"    class="active">🏠 Home</button>
-  <button id="mb-about"           >👤 About</button>
-  <button id="mb-skills"          >⚡ Skills</button>
-  <button id="mb-projects"        >💻 Projects</button>
-  <button id="mb-contact"         >📬 Contact</button>
-</div>
-
-<!-- ============================================================
-     HOME
-============================================================ -->
-<div class="page show" id="pg-home">
-  <p class="hello-label">Hello, I'm</p>
-  <h1 class="hero-name">Your Name</h1>
-  <div class="mca-badge">🎓 I am MCA Student</div>
-  <div class="typed-row"><span id="typed-el"></span><span class="cursor-blink"></span></div>
-  <p class="hero-desc">
-    I love building clean, responsive websites and learning new things every day.
-    Currently pursuing my MCA and exploring the world of frontend development.
-  </p>
-  <div class="hero-btn-row">
-    <button class="btn-outline"><i class="fas fa-download"></i> Download CV</button>
-    <button class="btn-clickme" id="clickme-btn">✨ Click Me!</button>
-  </div>
-  <div class="hero-socials">
-    <a href="#" title="GitHub"><i class="fab fa-github"></i></a>
-    <a href="#" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
-    <a href="#" title="Email"><i class="fas fa-envelope"></i></a>
-  </div>
-</div>
-
-<!-- ============================================================
-     ABOUT
-============================================================ -->
-<div class="page" id="pg-about">
-  <div class="sec-head">
-    <span class="sec-tag">Who Am I</span>
-    <h2 class="sec-title">About Me</h2>
-    <div class="sec-line"></div>
-  </div>
-  <div class="about-wrap">
-    <div class="about-avi">👨‍💻</div>
-    <div class="about-info">
-      <h2>Your Name</h2>
-      <div class="about-role"><i class="fas fa-code"></i> Frontend Developer &amp; MCA Student</div>
-      <p>
-        Hi! I'm an MCA student with a strong interest in <strong style="color:var(--accent)">Frontend Development</strong>.
-        I enjoy turning ideas into neat, responsive web pages using HTML, CSS, and JavaScript.
-        I'm still learning and growing every day — I love the process of building things from scratch.
-        I focus on writing clean code and making websites that look good and are easy to use.
-        Outside of coding, I enjoy exploring UI design to make web pages more attractive and user-friendly.
-        I'm always open to feedback and excited to work on new projects!
-      </p>
-      <div class="about-chips">
-        <span class="chip">HTML</span>
-        <span class="chip">CSS</span>
-        <span class="chip">JavaScript</span>
-        <span class="chip">React (Learning)</span>
-        <span class="chip">UI Design</span>
-        <span class="chip">MCA 2025</span>
-      </div>
-    </div>
-  </div>
-</div>
-
-<!-- ============================================================
-     SKILLS
-============================================================ -->
-<div class="page" id="pg-skills">
-  <div class="sec-head">
-    <span class="sec-tag">What I Know</span>
-    <h2 class="sec-title">My Skills</h2>
-    <div class="sec-line"></div>
-  </div>
-  <div class="skills-wrap">
-    <div class="sk-card"><div class="sk-top"><span class="sk-name">🌐 HTML</span><span class="sk-pct">85%</span></div><div class="sk-bar"><div class="sk-fill" data-w="85"></div></div></div>
-    <div class="sk-card"><div class="sk-top"><span class="sk-name">🎨 CSS / Bootstrap</span><span class="sk-pct">78%</span></div><div class="sk-bar"><div class="sk-fill" data-w="78"></div></div></div>
-    <div class="sk-card"><div class="sk-top"><span class="sk-name">⚙️ JavaScript (Basics)</span><span class="sk-pct">60%</span></div><div class="sk-bar"><div class="sk-fill" data-w="60"></div></div></div>
-    <div class="sk-card"><div class="sk-top"><span class="sk-name">⚛️ React.js (Learning)</span><span class="sk-pct">40%</span></div><div class="sk-bar"><div class="sk-fill" data-w="40"></div></div></div>
-    <div class="sk-card"><div class="sk-top"><span class="sk-name">🗄️ MySQL (Basic)</span><span class="sk-pct">55%</span></div><div class="sk-bar"><div class="sk-fill" data-w="55"></div></div></div>
-    <div class="sk-card"><div class="sk-top"><span class="sk-name">🛠️ Git &amp; GitHub</span><span class="sk-pct">65%</span></div><div class="sk-bar"><div class="sk-fill" data-w="65"></div></div></div>
-  </div>
-</div>
-
-<!-- ============================================================
-     PROJECTS  — self-managed, saved in browser
-============================================================ -->
-<div class="page" id="pg-projects">
-  <div class="sec-head">
-    <span class="sec-tag">What I've Built</span>
-    <h2 class="sec-title">My Projects</h2>
-    <div class="sec-line"></div>
-  </div>
-
-  <div class="proj-inner">
-    <!-- Top bar: filters + add button -->
-    <div class="proj-topbar">
-      <div class="proj-filters">
-        <button class="filter-btn active" data-filter="all">All</button>
-        <button class="filter-btn" data-filter="html">HTML &amp; CSS</button>
-        <button class="filter-btn" data-filter="js">JavaScript</button>
-        <button class="filter-btn" data-filter="react">React</button>
-        <button class="filter-btn" data-filter="python">Python</button>
-        <button class="filter-btn" data-filter="other">Other</button>
-      </div>
-      <button class="btn-add-proj" id="open-modal-btn">
-        <i class="fas fa-plus"></i> Add Project
+  <!-- ===========================
+       NAVIGATION BAR
+  =========================== -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="#" class="logo">
+        <i class="fas fa-bolt"></i> NEXORA
+      </a>
+      <nav>
+        <ul class="nav-links" id="nav-links">
+          <li><a href="#hero">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#features">Features</a></li>
+          <li><a href="#portfolio">Portfolio</a></li>
+          <li><a href="#testimonials">Testimonials</a></li>
+          <li><a href="#pricing">Pricing</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <button class="hamburger" id="hamburger" aria-label="Toggle Menu">
+        <span></span><span></span><span></span>
       </button>
     </div>
+  </header>
 
-    <!-- Cards render here -->
-    <div class="proj-grid" id="proj-grid">
-      <!-- Empty state (shown when no projects) -->
-      <div id="proj-empty">
-        <div class="empty-icon">📂</div>
-        <p>No projects yet.<br/>Click <strong style="color:var(--accent)">"+ Add Project"</strong> to upload your first project!</p>
+  <!-- ===========================
+       HERO SECTION
+  =========================== -->
+  <section class="hero" id="hero">
+    <div class="container hero-content">
+      <span class="badge">🚀 Welcome to NEXORA</span>
+      <h1>Build Beautiful <br /><span class="highlight">Digital Experiences</span></h1>
+      <p>A clean, modern, and fully responsive digital presence — crafted for professionals and businesses from Tamil Nadu, India.</p>
+      <div class="hero-buttons">
+        <a href="#services" class="btn btn-primary">Get Started</a>
+        <a href="#portfolio" class="btn btn-outline">View Work</a>
+      </div>
+    </div>
+    <div class="hero-image-wrap">
+      <img src="images/hero-image.png" alt="Hero Illustration" class="hero-img" onerror="this.style.display='none'" />
+    </div>
+    <div class="hero-wave">
+      <svg viewBox="0 0 1440 80" preserveAspectRatio="none"><path d="M0,40 C360,80 1080,0 1440,40 L1440,80 L0,80 Z" fill="#f0f6ff"/></svg>
+    </div>
+  </section>
+
+  <!-- ===========================
+       ABOUT SECTION
+  =========================== -->
+  <section class="about section-pad" id="about">
+    <div class="container about-grid">
+      <div class="about-visual">
+        <div class="about-box">
+          <i class="fas fa-award about-icon"></i>
+          <h3>5+ Years</h3>
+          <p>Industry Experience</p>
+        </div>
+        <div class="about-box accent">
+          <i class="fas fa-users about-icon"></i>
+          <h3>1,200+</h3>
+          <p>Happy Clients</p>
+        </div>
+        <div class="about-box">
+          <i class="fas fa-project-diagram about-icon"></i>
+          <h3>300+</h3>
+          <p>Projects Delivered</p>
+        </div>
+        <div class="about-box accent">
+          <i class="fas fa-globe about-icon"></i>
+          <h3>20+</h3>
+          <p>Countries Served</p>
+        </div>
+      </div>
+      <div class="about-text">
+        <span class="section-label">Who We Are</span>
+        <h2>We Create Digital Solutions <br />That Matter</h2>
+        <p>NEXORA is a passionate team of designers and developers based in Tamil Nadu, India — dedicated to crafting beautiful, high-performance web experiences. Our work speaks for itself — clean code, stunning design, and results that drive growth.</p>
+        <ul class="about-list">
+          <li><i class="fas fa-check-circle"></i> User-centered design approach</li>
+          <li><i class="fas fa-check-circle"></i> Performance-first development</li>
+          <li><i class="fas fa-check-circle"></i> End-to-end support &amp; maintenance</li>
+        </ul>
+        <a href="#contact" class="btn btn-primary">Let's Talk</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===========================
+       SERVICES CARDS
+  =========================== -->
+  <section class="services section-pad" id="services">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">What We Do</span>
+        <h2>Our Services</h2>
+        <p>NEXORA offers a full suite of digital services tailored to your needs.</p>
+      </div>
+      <div class="services-grid">
+        <div class="card service-card">
+          <div class="card-icon"><i class="fas fa-paint-brush"></i></div>
+          <h3>UI/UX Design</h3>
+          <p>Crafting intuitive interfaces and beautiful user experiences that convert and delight.</p>
+        </div>
+        <div class="card service-card">
+          <div class="card-icon"><i class="fas fa-code"></i></div>
+          <h3>Web Development</h3>
+          <p>Building fast, secure, and scalable websites using modern technologies and best practices.</p>
+        </div>
+        <div class="card service-card">
+          <div class="card-icon"><i class="fas fa-mobile-alt"></i></div>
+          <h3>Mobile Apps</h3>
+          <p>Native and cross-platform mobile applications that work seamlessly on all devices.</p>
+        </div>
+        <div class="card service-card">
+          <div class="card-icon"><i class="fas fa-chart-line"></i></div>
+          <h3>Digital Marketing</h3>
+          <p>Data-driven marketing strategies to grow your audience and boost your online presence.</p>
+        </div>
+        <div class="card service-card">
+          <div class="card-icon"><i class="fas fa-cloud"></i></div>
+          <h3>Cloud Solutions</h3>
+          <p>Reliable cloud infrastructure setup, migration, and management for modern businesses.</p>
+        </div>
+        <div class="card service-card">
+          <div class="card-icon"><i class="fas fa-shield-alt"></i></div>
+          <h3>Cybersecurity</h3>
+          <p>Protecting your digital assets with robust security audits and monitoring solutions.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===========================
+       FEATURES
+  =========================== -->
+  <section class="features section-pad" id="features">
+    <div class="container features-grid">
+      <div class="features-text">
+        <span class="section-label">Why Choose NEXORA</span>
+        <h2>Packed With Features <br />You'll Love</h2>
+        <p>Everything you need to build, launch, and grow your digital product is right here.</p>
+        <div class="feature-list">
+          <div class="feature-item">
+            <div class="feature-icon"><i class="fas fa-bolt"></i></div>
+            <div>
+              <h4>Blazing Fast</h4>
+              <p>Optimized for speed with minimal load times and smooth interactions.</p>
+            </div>
+          </div>
+          <div class="feature-item">
+            <div class="feature-icon"><i class="fas fa-expand-arrows-alt"></i></div>
+            <div>
+              <h4>Fully Responsive</h4>
+              <p>Looks perfect on desktops, tablets, and mobile phones.</p>
+            </div>
+          </div>
+          <div class="feature-item">
+            <div class="feature-icon"><i class="fas fa-universal-access"></i></div>
+            <div>
+              <h4>Accessible</h4>
+              <p>Built with accessibility in mind — everyone can use your site.</p>
+            </div>
+          </div>
+          <div class="feature-item">
+            <div class="feature-icon"><i class="fas fa-cogs"></i></div>
+            <div>
+              <h4>Easy to Customize</h4>
+              <p>Clean, well-organized code that's simple to adapt to any brand.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="features-visual">
+        <div class="feature-card-big">
+          <i class="fas fa-star"></i>
+          <h3>Top Rated</h3>
+          <p>Consistently rated 5 stars by our clients for quality and delivery.</p>
+          <div class="stars">
+            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+            <i class="fas fa-star"></i><i class="fas fa-star"></i>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===========================
+       PORTFOLIO (Upload Your Own Projects)
+  =========================== -->
+  <section class="portfolio section-pad" id="portfolio">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">My Work</span>
+        <h2>Recent Projects</h2>
+        <p>Upload and showcase your own real projects. Click any project card to preview or open it.</p>
+      </div>
+
+      <div class="portfolio-toolbar">
+        <div class="portfolio-filter">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="web">Web</button>
+          <button class="filter-btn" data-filter="mobile">Mobile</button>
+          <button class="filter-btn" data-filter="design">Design</button>
+        </div>
+        <button class="btn btn-primary" id="open-upload-modal">
+          <i class="fas fa-plus"></i> Upload Project
+        </button>
+      </div>
+
+      <!-- Projects are dynamically rendered here from your uploads -->
+      <div class="portfolio-grid" id="portfolio-grid"></div>
+    </div>
+  </section>
+
+  <!-- Upload Project Modal -->
+  <div class="modal-backdrop" id="upload-modal" aria-hidden="true">
+    <div class="modal-card" role="dialog" aria-labelledby="upload-modal-title">
+      <div class="modal-header">
+        <h3 id="upload-modal-title"><i class="fas fa-cloud-upload-alt"></i> Upload Your Project</h3>
+        <button class="modal-close" id="close-upload-modal" aria-label="Close modal">
+          <i class="fas fa-times"></i>
+        </button>
+      </div>
+      <form id="upload-project-form" novalidate>
+        <div class="form-group">
+          <label for="project-title">Project Title *</label>
+          <input type="text" id="project-title" placeholder="e.g., E-Commerce Web App" required />
+          <span class="error-msg" id="project-title-error"></span>
+        </div>
+        <div class="form-group">
+          <label for="project-category">Category *</label>
+          <select id="project-category" required>
+            <option value="web">Web</option>
+            <option value="mobile">Mobile</option>
+            <option value="design">Design</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="project-image">Project Screenshot / Image *</label>
+          <label for="project-image" class="file-dropzone" id="file-dropzone">
+            <i class="fas fa-image"></i>
+            <span id="file-label-text">Click to choose an image (PNG, JPG, WebP)</span>
+            <input type="file" id="project-image" accept="image/*" hidden />
+          </label>
+          <div class="image-preview-wrap" id="image-preview-wrap">
+            <img id="image-preview" src="" alt="Project Preview" />
+          </div>
+          <span class="error-msg" id="project-image-error"></span>
+        </div>
+        <div class="form-group">
+          <label for="project-url">Live Project URL (Optional)</label>
+          <input type="url" id="project-url" placeholder="https://your-project-link.com" />
+          <span class="error-msg" id="project-url-error"></span>
+        </div>
+        <div class="form-group">
+          <label for="project-desc">Short Description (Optional)</label>
+          <textarea id="project-desc" rows="3" placeholder="What does this project do? What tools did you use?"></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary btn-full">
+          <i class="fas fa-check"></i> Save &amp; Add Project
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Project View / Preview Modal -->
+  <div class="modal-backdrop" id="preview-modal" aria-hidden="true">
+    <div class="modal-card modal-card-lg" role="dialog" aria-labelledby="preview-modal-title">
+      <div class="modal-header">
+        <div>
+          <span class="section-label" id="preview-category">Web</span>
+          <h3 id="preview-modal-title">Project Title</h3>
+        </div>
+        <button class="modal-close" id="close-preview-modal" aria-label="Close preview">
+          <i class="fas fa-times"></i>
+        </button>
+      </div>
+      <div class="preview-image-box">
+        <img id="preview-modal-img" src="" alt="Project Screenshot" />
+      </div>
+      <p class="preview-desc" id="preview-modal-desc"></p>
+      <div class="preview-actions">
+        <a href="#" target="_blank" rel="noopener noreferrer" class="btn btn-primary" id="preview-live-link">
+          <i class="fas fa-external-link-alt"></i> Open Live Project
+        </a>
+        <button type="button" class="btn btn-danger-outline" id="delete-project-btn">
+          <i class="fas fa-trash-alt"></i> Remove Project
+        </button>
       </div>
     </div>
   </div>
-</div>
 
-<!-- ============================================================
-     CONTACT
-============================================================ -->
-<div class="page" id="pg-contact">
-  <div class="sec-head">
-    <span class="sec-tag">Get In Touch</span>
-    <h2 class="sec-title">Contact Me</h2>
-    <div class="sec-line"></div>
-  </div>
-  <div class="contact-wrap">
-    <div class="contact-info">
-      <div>
-        <h3>Let's Talk! 👋</h3>
-        <p style="margin-top:0.4rem;">Have a question, want to collaborate, or just want to say hi? Drop a message!</p>
+  <!-- ===========================
+       TESTIMONIALS
+  =========================== -->
+  <section class="testimonials section-pad" id="testimonials">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">Client Love</span>
+        <h2>What People Say</h2>
+        <p>Real words from real clients who trusted NEXORA with their projects.</p>
       </div>
-      <div class="c-row"><i class="fas fa-user"></i> MONICA KRISHNAN</div>
-      <div class="c-row"><i class="fas fa-envelope"></i> monicakrish204@gmail.com</div>
-      <div class="c-row"><i class="fas fa-phone"></i> +91 9994959515</div>
-      <div class="c-row"><i class="fas fa-map-marker-alt"></i> Tirupur, Tamil Nadu</div>
-      <div class="contact-socials">
-        <a href="#"><i class="fab fa-github"></i></a>
-        <a href="#"><i class="fab fa-linkedin-in"></i></a>
-        <a href="#"><i class="fab fa-twitter"></i></a>
+      <div class="testimonials-slider" id="testimonials-slider">
+        <div class="testimonial-track" id="testimonial-track">
+          <div class="testimonial-card">
+            <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+            <p>"NEXORA transformed our online presence. The design is stunning and our traffic doubled in 3 months!"</p>
+            <div class="client-info">
+              <div class="avatar">JD</div>
+              <div><strong>Jane Doe</strong><span>CEO, StartupCo</span></div>
+            </div>
+          </div>
+          <div class="testimonial-card">
+            <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+            <p>"Incredible team! They delivered our mobile app on time, within budget, and beyond expectations."</p>
+            <div class="client-info">
+              <div class="avatar">MS</div>
+              <div><strong>Mark Smith</strong><span>Founder, AppVenture</span></div>
+            </div>
+          </div>
+          <div class="testimonial-card">
+            <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i></div>
+            <p>"Professional, responsive, and highly skilled. I'd recommend NEXORA to any business looking to grow."</p>
+            <div class="client-info">
+              <div class="avatar">RL</div>
+              <div><strong>Rachel Lee</strong><span>Marketing Director, GrowthHub</span></div>
+            </div>
+          </div>
+        </div>
       </div>
-    </div>
-    <div class="contact-form">
-      <input type="text"  placeholder="Your Name"/>
-      <input type="email" placeholder="Your Email"/>
-      <input type="text"  placeholder="Subject"/>
-      <textarea           placeholder="Your Message"></textarea>
-      <button class="btn-primary" style="width:100%;justify-content:center;">
-        <i class="fas fa-paper-plane"></i> Send Message
-      </button>
-    </div>
-  </div>
-</div>
-
-<footer></footer>
-
-<!-- ============================================================
-     ADD PROJECT MODAL
-============================================================ -->
-<div class="modal-overlay" id="modal-overlay">
-  <div class="modal">
-    <div class="modal-header">
-      <h3>➕ Add New Project</h3>
-      <button class="modal-close" id="close-modal-btn"><i class="fas fa-times"></i></button>
-    </div>
-
-    <div class="form-row">
-      <label>PROJECT TITLE *</label>
-      <input type="text" id="f-title" placeholder="e.g. To-Do List App"/>
-    </div>
-
-    <div class="form-row">
-      <label>SHORT DESCRIPTION *</label>
-      <textarea id="f-desc" placeholder="What does this project do? What did you learn?"></textarea>
-    </div>
-
-    <div class="form-2col">
-      <div class="form-row">
-        <label>EMOJI / ICON</label>
-        <input type="text" id="f-emoji" placeholder="e.g. 🧮" maxlength="4"/>
-        <span class="form-hint">Pick any emoji for your project</span>
-      </div>
-      <div class="form-row">
-        <label>CATEGORY *</label>
-        <select id="f-cat">
-          <option value="html">HTML &amp; CSS</option>
-          <option value="js">JavaScript</option>
-          <option value="react">React</option>
-          <option value="python">Python</option>
-          <option value="other">Other</option>
-        </select>
+      <div class="slider-controls">
+        <button class="slider-btn" id="prev-btn"><i class="fas fa-chevron-left"></i></button>
+        <div class="slider-dots" id="slider-dots"></div>
+        <button class="slider-btn" id="next-btn"><i class="fas fa-chevron-right"></i></button>
       </div>
     </div>
+  </section>
 
-    <div class="form-row">
-      <label>TECHNOLOGIES USED</label>
-      <input type="text" id="f-tags" placeholder="e.g. HTML, CSS, JavaScript"/>
-      <span class="form-hint">Separate with commas</span>
-    </div>
-
-    <div class="form-2col">
-      <div class="form-row">
-        <label>GITHUB LINK</label>
-        <input type="url" id="f-github" placeholder="https://github.com/..."/>
+  <!-- ===========================
+       PRICING
+  =========================== -->
+  <section class="pricing section-pad" id="pricing">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">Plans &amp; Pricing</span>
+        <h2>Simple, Transparent Pricing</h2>
+        <p>Choose a plan that fits your goals and budget — no hidden fees.</p>
       </div>
-      <div class="form-row">
-        <label>LIVE DEMO LINK</label>
-        <input type="url" id="f-live" placeholder="https://..."/>
+      <div class="pricing-grid">
+        <div class="pricing-card">
+          <div class="plan-name">Starter</div>
+          <div class="plan-price"><span>$</span>29<small>/mo</small></div>
+          <ul class="plan-features">
+            <li><i class="fas fa-check"></i> 1 Website</li>
+            <li><i class="fas fa-check"></i> 10 GB Storage</li>
+            <li><i class="fas fa-check"></i> Basic Analytics</li>
+            <li><i class="fas fa-check"></i> Email Support</li>
+            <li class="disabled"><i class="fas fa-times"></i> Custom Domain</li>
+            <li class="disabled"><i class="fas fa-times"></i> Priority Support</li>
+          </ul>
+          <a href="#contact" class="btn btn-outline">Get Started</a>
+        </div>
+        <div class="pricing-card popular">
+          <div class="popular-badge">Most Popular</div>
+          <div class="plan-name">Pro</div>
+          <div class="plan-price"><span>$</span>79<small>/mo</small></div>
+          <ul class="plan-features">
+            <li><i class="fas fa-check"></i> 5 Websites</li>
+            <li><i class="fas fa-check"></i> 50 GB Storage</li>
+            <li><i class="fas fa-check"></i> Advanced Analytics</li>
+            <li><i class="fas fa-check"></i> Priority Support</li>
+            <li><i class="fas fa-check"></i> Custom Domain</li>
+            <li class="disabled"><i class="fas fa-times"></i> White Label</li>
+          </ul>
+          <a href="#contact" class="btn btn-primary">Get Started</a>
+        </div>
+        <div class="pricing-card">
+          <div class="plan-name">Enterprise</div>
+          <div class="plan-price"><span>$</span>199<small>/mo</small></div>
+          <ul class="plan-features">
+            <li><i class="fas fa-check"></i> Unlimited Websites</li>
+            <li><i class="fas fa-check"></i> 500 GB Storage</li>
+            <li><i class="fas fa-check"></i> Full Analytics Suite</li>
+            <li><i class="fas fa-check"></i> 24/7 Dedicated Support</li>
+            <li><i class="fas fa-check"></i> Custom Domain</li>
+            <li><i class="fas fa-check"></i> White Label</li>
+          </ul>
+          <a href="#contact" class="btn btn-outline">Get Started</a>
+        </div>
       </div>
     </div>
+  </section>
 
-    <div class="modal-footer">
-      <button class="btn-cancel" id="cancel-modal-btn">Cancel</button>
-      <button class="btn-save" id="save-proj-btn"><i class="fas fa-save"></i> Save Project</button>
+  <!-- ===========================
+       CONTACT FORM
+  =========================== -->
+  <section class="contact section-pad" id="contact">
+    <div class="container contact-grid">
+      <div class="contact-info">
+        <span class="section-label">Get In Touch</span>
+        <h2>Let's Start a Project Together</h2>
+        <p>Have a question or want to work with NEXORA? Fill out the form and we'll get back to you within 24 hours.</p>
+        <ul class="contact-details">
+          <li><i class="fas fa-map-marker-alt"></i> Tamil Nadu, India</li>
+          <li><i class="fas fa-phone"></i> <a href="tel:+919994959515">+91 99949 59515</a></li>
+          <li><i class="fas fa-envelope"></i> <a href="mailto:hello@nexora.in">hello@nexora.in</a></li>
+          <li><i class="fas fa-globe"></i> <a href="https://nexora.in" target="_blank" rel="noopener">nexora.in</a></li>
+        </ul>
+        <div class="social-links">
+          <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+          <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+          <a href="#" aria-label="GitHub"><i class="fab fa-github"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+        </div>
+      </div>
+      <form class="contact-form" id="contact-form" novalidate>
+        <div class="form-group">
+          <label for="name">Full Name</label>
+          <input type="text" id="name" name="name" placeholder="John Doe" required />
+          <span class="error-msg" id="name-error"></span>
+        </div>
+        <div class="form-group">
+          <label for="email">Email Address</label>
+          <input type="email" id="email" name="email" placeholder="john@example.com" required />
+          <span class="error-msg" id="email-error"></span>
+        </div>
+        <div class="form-group">
+          <label for="subject">Subject</label>
+          <input type="text" id="subject" name="subject" placeholder="Project Inquiry" />
+        </div>
+        <div class="form-group">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" placeholder="Tell us about your project..." required></textarea>
+          <span class="error-msg" id="message-error"></span>
+        </div>
+        <button type="submit" class="btn btn-primary btn-full">
+          <i class="fas fa-paper-plane"></i> Send Message
+        </button>
+        <div class="form-success" id="form-success">
+          <i class="fas fa-check-circle"></i> Message sent! NEXORA will be in touch soon.
+        </div>
+      </form>
     </div>
-  </div>
-</div>
+  </section>
 
-<script src="script.js"></script>
+  <!-- ===========================
+       FOOTER
+  =========================== -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#" class="logo"><i class="fas fa-bolt"></i> NEXORA</a>
+        <p>Building digital experiences that inspire, engage, and convert — from Tamil Nadu, India.</p>
+      </div>
+      <div class="footer-links">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#portfolio">Portfolio</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="#services">Web Development</a></li>
+          <li><a href="#services">UI/UX Design</a></li>
+          <li><a href="#services">Mobile Apps</a></li>
+          <li><a href="#services">Digital Marketing</a></li>
+        </ul>
+      </div>
+      <div class="footer-newsletter">
+        <h4>Stay Updated</h4>
+        <p>Subscribe to NEXORA's newsletter for tips and updates.</p>
+        <div class="newsletter-form">
+          <input type="email" id="newsletter-email" placeholder="Your email..." aria-label="Newsletter email" />
+          <button class="btn btn-primary" id="newsletter-btn" type="button">Subscribe</button>
+        </div>
+        <span class="newsletter-msg" id="newsletter-msg"></span>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 NEXORA. All rights reserved. Built with ❤️ in Tamil Nadu, India.</p>
+    </div>
+  </footer>
+
+  <!-- Back to Top Button -->
+  <button class="back-to-top" id="back-to-top" aria-label="Back to top">
+    <i class="fas fa-chevron-up"></i>
+  </button>
+
+  <script src="script.js"></script>
 </body>
 </html>
